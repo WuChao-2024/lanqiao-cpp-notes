@@ -1,0 +1,41 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.stackdump
+a.out
+/build/
+/bin/
+/obj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.suo
+*.user
+*.layout
+*.depend
+*.cbp
+Dev-C++/
+RedPanda-C++
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地调试产生的输入输出（仓库自带的样例 data/迷宫.in、data/迷宫.ans 等不受影响）
+data.in
+data.out
+*_in.txt
+*_out.txt
